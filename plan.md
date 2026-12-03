@@ -61,8 +61,10 @@ portfolio/
 One session is about 1 hour. Tick each item when its checkpoint passes.
 
 ### Dec 4–5: first page on the internet
-- [ ] Day 1: make the folder a git repository, write the ignore rules, write a first `docs/index.html`, first commit
-- [ ] Day 2: create the GitHub repository, push, turn on GitHub Pages
+- [x] Day 1: make the folder a git repository, write the ignore rules, write a first `docs/index.html`, first commit
+- [x] Day 2: create the GitHub repository, push, turn on GitHub Pages
+
+Done on 3 December, a day early. Live at https://balavigneshcse.github.io/portfolio/
 
 Checkpoint: my name shows at `https://<username>.github.io/<repo>/`, and a second pushed change appears there.
 
@@ -180,7 +182,7 @@ On start.spring.io the defaults are Gradle and Java 17, so Maven and Java 21 mus
 
 - [x] GitHub account exists
 - [x] Repository name: `portfolio`, at https://github.com/Balavigneshcse/portfolio (the site will be at https://balavigneshcse.github.io/portfolio/)
-- [ ] Which email appears in public commits: my own or GitHub's private one
+- [x] Which email appears in public commits: my own
 - [ ] Which three projects go on the page
 - [ ] Do I remember the PostgreSQL password from installation
 - [ ] Does the Maven wrapper run on this machine (never tried; my Windows user folder has a space in its name)
@@ -194,3 +196,4 @@ On start.spring.io the defaults are Gradle and Java 17, so Maven and Java 21 mus
 | Date | What I did |
 |---|---|
 | 3 Dec 2026 | Plan agreed. Created the empty GitHub repository `portfolio`. |
+| 3 Dec 2026 | Made the folder a git repository, wrote `.gitignore`, wrote the first `docs/index.html`, made three commits, pushed to GitHub, turned on GitHub Pages. The first page is live. Learned: untracked → staged → committed, commit vs push, local vs remote repository, HTML typos fail silently. |
