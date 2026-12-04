@@ -40,3 +40,17 @@ an proffisional simple neat attractive portfolio
 
 ## Sections, in order
 1.
+## colours 
+Your final colours
+Role	Light	Dark
+Page	#FFFFFF	#171614
+Card	#F5F3EE	#201F1C
+Line	#E4E0D8	#33312C
+Text	#1F1D1A	#ECE9E2
+Muted text	#6B665E	#A39E94
+Accent	Button blend	Text on button	Link, light	Link, dark
+Blue	#1A61EB → #8F38ED	#FFFFFF	#1A61EB	#7FB2FF
+Green	#037B50 → #01768A	#FFFFFF	#037B50	#6FD3A0
+Berry	#C71C8A → #D4204C	#FFFFFF	#C71C8A	#FF8FB3
+Amber	#F7A70A → #F9741B	#1F1D1A	#C63E01	#FFA366
+Violet	#8441ED → #C61FA0	#FFFFFF	#8441ED	#BFA2FF

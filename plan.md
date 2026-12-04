@@ -18,6 +18,8 @@ A personal portfolio website, built from an empty folder to a public URL, that i
 | Backend | Java 21 + Spring Boot 4.2.0, built with Maven (through the Maven wrapper) |
 | Database | PostgreSQL 18 |
 | Editors | VS Code for the frontend, IntelliJ IDEA for the backend |
+| Themes | Light and dark mode, both fully designed, with a switch button |
+| Colours | White page in light mode, charcoal in dark mode, warm grey cards. Five accents (blue, green, berry, amber, violet), one chosen per visit. The main button blends two colours. Hex codes go in `design.md` |
 | Time | Minimum 1 hour a day, starting 4 December 2026 |
 | Order | Frontend in December, backend in January |
 | Frontend live by | 4 January 2027 |
@@ -71,7 +73,8 @@ Checkpoint: my name shows at `https://<username>.github.io/<repo>/`, and a secon
 ### Dec 6–7: design plan
 - [ ] Pick two or three portfolio sites I like and say what I like about each
 - [ ] Decide the sections and their order; sketch the layout on paper for phone and laptop
-- [ ] Choose colours and fonts
+- [x] Choose colours (done 4 December)
+- [ ] Choose fonts
 
 Checkpoint: a sketch and a short list of colours and fonts I can build from.
 
@@ -82,13 +85,14 @@ Checkpoint: a sketch and a short list of colours and fonts I can build from.
 Checkpoint: the live page shows all four sections with no CSS, and each menu link jumps to its section.
 
 ### Dec 11–19: CSS
-- [ ] Colour and font variables, typography, spacing
+- [ ] Colour and font variables for both light and dark themes, typography, spacing
 - [ ] Layout with flexbox and grid, written for phones first
 - [ ] Navigation, project cards, form and button styles, hover and focus states
 
 Checkpoint: at phone width there is one column and no sideways scrolling; at laptop width the projects form a grid; the live site looks the same on a real phone.
 
 ### Dec 20–22: JavaScript interactions
+- [ ] Light/dark switch button that remembers the visitor's choice
 - [ ] Mobile menu button
 - [ ] Sections animate in on scroll
 - [ ] Contact form checks its fields and shows messages (nothing is sent yet)
@@ -197,3 +201,4 @@ On start.spring.io the defaults are Gradle and Java 17, so Maven and Java 21 mus
 |---|---|
 | 3 Dec 2026 | Plan agreed. Created the empty GitHub repository `portfolio`. |
 | 3 Dec 2026 | Made the folder a git repository, wrote `.gitignore`, wrote the first `docs/index.html`, made three commits, pushed to GitHub, turned on GitHub Pages. The first page is live. Learned: untracked → staged → committed, commit vs push, local vs remote repository, HTML typos fail silently. |
+| 4 Dec 2026 | Looked at real handmade portfolio sites for reference. Chose the colours for both modes: white page, warm grey cards, near-black text, five accents and a two-colour blend for the main button. Learned: a blend only looks clean between neighbouring colours of similar brightness, dark orange looks brown, and every text colour needs a contrast of at least 4.5 to 1 against its background. |
