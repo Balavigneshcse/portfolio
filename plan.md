@@ -20,6 +20,7 @@ A personal portfolio website, built from an empty folder to a public URL, that i
 | Editors | VS Code for the frontend, IntelliJ IDEA for the backend |
 | Themes | Light and dark mode, both fully designed, with a switch button |
 | Colours | White page in light mode, charcoal in dark mode, warm grey cards. Five accents (blue, green, berry, amber, violet), one chosen per visit. The main button blends two colours. Hex codes go in `design.md` |
+| Fonts | Inter for everything, loaded from Google Fonts: weight 800 for headings, 500 for buttons and small labels, 400 for normal text |
 | Time | Minimum 1 hour a day, starting 4 December 2026 |
 | Order | Frontend in December, backend in January |
 | Frontend live by | 4 January 2027 |
@@ -74,7 +75,7 @@ Checkpoint: my name shows at `https://<username>.github.io/<repo>/`, and a secon
 - [ ] Pick two or three portfolio sites I like and say what I like about each
 - [ ] Decide the sections and their order; sketch the layout on paper for phone and laptop
 - [x] Choose colours (done 4 December)
-- [ ] Choose fonts
+- [x] Choose fonts (done 4 December)
 
 Checkpoint: a sketch and a short list of colours and fonts I can build from.
 
@@ -202,3 +203,4 @@ On start.spring.io the defaults are Gradle and Java 17, so Maven and Java 21 mus
 | 3 Dec 2026 | Plan agreed. Created the empty GitHub repository `portfolio`. |
 | 3 Dec 2026 | Made the folder a git repository, wrote `.gitignore`, wrote the first `docs/index.html`, made three commits, pushed to GitHub, turned on GitHub Pages. The first page is live. Learned: untracked → staged → committed, commit vs push, local vs remote repository, HTML typos fail silently. |
 | 4 Dec 2026 | Looked at real handmade portfolio sites for reference. Chose the colours for both modes: white page, warm grey cards, near-black text, five accents and a two-colour blend for the main button. Learned: a blend only looks clean between neighbouring colours of similar brightness, dark orange looks brown, and every text colour needs a contrast of at least 4.5 to 1 against its background. |
+| 4 Dec 2026 | Compared eleven font options set in my own colours and chose Inter for everything. Wrote the colours into `design.md` and committed them. |
